@@ -1,0 +1,23 @@
+=== TABLE DES MATIÈRES AVEC REF CELLULES ===
+
+ fichier /content/drive/MyDrive/Colab_Notebooks/projet/version 2.2.MLP.ipynb
+
+ I Imports + paramètres globaux  (cellule 0)
+ II Génération des données (train + test)  (cellule 2)
+ III Loss CVaR (ES)  (cellule 4)
+ IV Construction du modèle Deep Hedging pour un stddev_value  (cellule 7)
+ V Boucle d’entraînement sur les stddev_value  (cellule 9)
+ VI Calcul référence (Black-Scholes)  (cellule 11)
+ VII courbes  (cellule 13)
+   7.1 Courbes Loss vs epoch (une courbe par stddev)  (cellule 14)
+   7.2  Courbes Delta vs Spot (un graphique par stddev)  (cellule 16)
+   7.3 Courbes P&L moyen en fonction de stddev_value  (cellule 18)
+ VIII interprétations à ce stade  (cellule 20)
+   8.1 courbes de loss et spots avec K=S0  (cellule 20)
+   8.2 courbes de P&L  avec K=S0  (cellule 20)
+   8.1 courbes de loss et spots avec T<>S0  (cellule 20)
+   8.2 courbes de P&L  avec T<>S0  (cellule 20)
+ IX: Annexes: création du fichier de bibliothèques / versions utilisées et création d'un fichier texte table des matières du fichier colab  (cellule 21)
+   9.1  création et affichage du fichier de bibliothèques  (cellule 22)
+   9.2 création et téléchargement de la table des matières Colab, avec ou sans référence cellule  (cellule 25)
+ X stades suivants  (cellule 28)
